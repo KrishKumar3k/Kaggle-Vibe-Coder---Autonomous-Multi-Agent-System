@@ -1,0 +1,29 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and config
+.env
+.env.*
+!.env.example
+.venv/
+env/
+venv/
+ENV/
+
+# Data, Models and Logs (keep folder structure but ignore all generated/testing contents)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

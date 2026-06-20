@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  vibe-coder:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - KAGGLE_USERNAME=${KAGGLE_USERNAME}
+      - KAGGLE_KEY=${KAGGLE_KEY}
+      - ENCRYPTION_KEY=${ENCRYPTION_KEY}
+      - MOCK_MODE=${MOCK_MODE:-True}
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
